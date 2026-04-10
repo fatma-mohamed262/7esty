@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دليل تعريف - حصتي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Cairo", sans-serif;
+        background-color: #ffffff;
+      }
+      .input-box {
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        transition: 0.3s;
+      }
+      .input-box:focus-within {
+        border-color: #4d8076;
+        ring: 1px #4d8076;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+   <nav class=" md:px-8 px-4 py-4 shadow-lg bg-white sticky top-0 z-50 w-full">
+    <div class="md:w-[80%] mx-auto flex items-center justify-between w-full ">
+        <div class="flex items-center gap-4">
+        <a href="index.html" class="font-bold text-2xl text-[#4D8076]">حصتك<span class="text-[#D98E73]">.</span></a>
+        <div class="h-10 w-[1px] bg-gray-200 mx-2"></div>
+      
+    </div>
+
+    
+
+    <div class="flex items-center md:gap-4 gap-2">
+        <div class=" md:flex items-center md:gap-3 gap-2">
+       
+ 
+        <div class="relative inline-block">
+            <button id="dropdownDefaultButton" data-dropdown-toggle="dropdown"
+                class="w-10 h-8 flex items-center justify-center border-2 border-[#608F86] rounded-md text-[#608F86] font-bold hover:border-[#DBA084] hover:text-[#DBA084] transition">
+                ع
+            </button>
+
+            <div id="dropdown" class="hidden absolute right-0 mt-2 w-36 bg-white rounded-lg shadow border">
+                <ul class="py-2 text-sm text-gray-700">
+                    <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-lang="ar">العربية</a></li>
+                    <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-lang="en">English</a></li>
+                    <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-lang="fr">Français</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+        <a href="login.html" class="bg-[#4D8076] text-white px-4 md:px-8 py-2 rounded-lg font-bold hover:bg-[#3d665e] transition" data-key="Registration_button" > التسجيل
+        </a>
+        <a href="login2.html" class="bg-gray-100 text-gray-700 md:px-6 px-4 py-2 rounded-lg font-medium hover:bg-gray-200" data-key="login_button">
+            دخول
+        </a>
+         <div class="relative cursor-pointer">
+           <a href="view-cart.html">  <span class="absolute -top-2 -right-2 bg-black text-white text-[10px] w-5 h-5 flex items-center justify-center rounded-full">0</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-[#4D8076]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg></a>
+        </div>
+    </div>
+    </div>
+</nav>
+
+    <section>
+      <div class="max-w-6xl mx-auto mt-10 bg-white p-8 shadow">
+        <!-- العنوان -->
+        <div class="text-right mb-6">
+          <h2 class="text-2xl font-medium">محتويات السلة</h2>
+          <p class="text-gray-500 mt-1">
+            قائمة الباقات التي تم إضافتها إلى السلة
+          </p>
+          <div class="w-24 h-[2px] bg-[#608f85] mt-2"></div>
+        </div>
+
+        <!-- الجدول -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-right shadow-l">
+            <thead class="bg-[#6B8F87] text-white">
+              <tr>
+                <th class="py-3 px-10">اسم الباقة</th>
+                <th class="py-3">اسم المعلم</th>
+                <th class="py-3">أوقات الحصص</th>
+                <th class="py-3">مجموع الحصص</th>
+                <th class="py-3">سعر الباقة</th>
+              </tr>
+            </thead>
+            <!-- <div class="w-full h-[2px] bg-[#608f85] mt-2"></div> -->
+
+            <tbody class="text-gray-700">
+              <tr class="">
+                <td class="px-4 text-start text-black font-bold" colspan="4">
+                  لم يتم إضافة باقات إلى السلة
+                </td>
+              </tr>
+              <tr class="border-b">
+                <td class="px-4 text-start text-black font-bold" colspan="4">
+                  الإجمالي المستحق
+                </td>
+
+                <td class="p-4 text-[#608f85] font-bold">ريال سعودي</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="w-full h-[2px] bg-[#608f85] mt-4"></div>
+
+          <div
+            class="max-w-xl mx-auto mt-10 bg-white shadow p-8 rounded border"
+          >
+            <h2 class="text-2xl font-bold text-center mb-6">
+              يرجى التسجيل للوصول لخطوة الدفع
+            </h2>
+
+            <form class="space-y-4">
+              <!-- الاسم -->
+              <div class="flex border rounded overflow-hidden">
+                <input
+                  type="text"
+                  placeholder="يرجى إدخال الإسم"
+                  class="w-full p-3 outline-none"
+                />
+                <span class="border-r flex items-center px-3">
+                  <img src="images/inpt_ion1.webp" alt="phone" />
+                </span>
+              </div>
+
+              <!-- الايميل -->
+              <div class="flex border rounded overflow-hidden">
+                <input
+                  type="email"
+                  placeholder="يرجى إدخال البريد الإلكتروني"
+                  class="w-full p-3 outline-none"
+                />
+                <span class="flex items-center border-r px-3">
+                  <img src="images/inpt_eml.webp" alt="email" />
+                </span>
+              </div>
+
+              <!-- الهاتف -->
+              <!-- <div class="flex border rounded overflow-hidden">
+
+
+
+<input type="text" placeholder="يرجى إدخال رقم الجوال"
+class="w-full p-3 outline-none">
+
+<div class="flex items-center gap-2 px-3 border-r">
+<img src="https://flagcdn.com/w20/eg.png">
+<span>+20</span>
+</div>
+
+</div> -->
+              <div class="flex border rounded">
+                <div class="relative inline-block">
+                  <!-- الزرار -->
+                  <button
+                    type="button"
+                    id="countryBtn"
+                    class="flex items-center gap-6 border border-l px-3 py-3"
+                  >
+                    <div class="flex items-center gap-2">
+                      <img
+                        id="selectedFlag"
+                        src="https://flagcdn.com/w20/eg.png"
+                        class="w-5 h-5"
+                      />
+                      <span id="selectedCode">+20</span>
+                    </div>
+
+                    <span id="arrow">▼</span>
+                  </button>
+
+                  <!-- القائمة -->
+                  <ul
+                    id="countryList"
+                    class="absolute hidden bg-white border rounded mt-1 w-full shadow z-50"
+                  >
+                    <li
+                      class="flex items-center gap-2 p-2 hover:bg-gray-100 cursor-pointer"
+                      data-code="+20"
+                      data-flag="https://flagcdn.com/w20/eg.png"
+                    >
+                      <img
+                        src="https://flagcdn.com/w20/eg.png"
+                        class="w-5 h-5"
+                      />
+                      +20
+                    </li>
+
+                    <li
+                      class="flex items-center gap-2 p-2 hover:bg-gray-100 cursor-pointer"
+                      data-code="+966"
+                      data-flag="https://flagcdn.com/w20/sa.png"
+                    >
+                      <img
+                        src="https://flagcdn.com/w20/sa.png"
+                        class="w-5 h-5"
+                      />
+                      +966
+                    </li>
+
+                    <li
+                      class="flex items-center gap-2 p-2 hover:bg-gray-100 cursor-pointer"
+                      data-code="+971"
+                      data-flag="https://flagcdn.com/w20/ae.png"
+                    >
+                      <img
+                        src="https://flagcdn.com/w20/ae.png"
+                        class="w-5 h-5"
+                      />
+                      +971
+                    </li>
+
+                    <li
+                      class="flex items-center gap-2 p-2 hover:bg-gray-100 cursor-pointer"
+                      data-code="+1"
+                      data-flag="https://flagcdn.com/w20/us.png"
+                    >
+                      <img
+                        src="https://flagcdn.com/w20/us.png"
+                        class="w-5 h-5"
+                      />
+                      +1
+                    </li>
+                  </ul>
+                </div>
+
+                <input
+                  type="tel"
+                  class="rounded block w-full p-3 text-right"
+                  placeholder="يرجى ادخال رقم الهاتف"
+                />
+                <span class="border-r w-[50px] flex items-center px-3">
+                  <img src="images/inpt_ion3.webp" alt="phone" />
+                </span>
+              </div>
+
+              <!-- المرحلة -->
+              <div class="flex border rounded overflow-hidden">
+                <input
+                  class="w-full p-3 outline-none bg-white"
+                  placeholder="المرحله الدراسيه"
+                  type="text"
+                />
+
+                <span class="border-r flex items-center text-gray-300 px-4"> ▼ </span>
+
+ 
+              </div>
+              <div class="flex border rounded overflow-hidden">
+                <input
+                  class="w-full p-3 outline-none bg-white"
+                  placeholder="اختر الصف الدراسى"
+                  type="text"
+                />
+
+
+                <span class=" flex items-center px-4 border-r text-gray-300">
+                  ▼
+                </span>
+
+                <!-- <select class="w-full p-3 outline-none bg-white text-gray-500">
+                  <option>اختر الصف الدراسي</option>
+                  <option>الصف الأول</option>
+                  <option>الصف الثاني</option>
+                  <option>الصف الثالث</option>
+                </select> -->
+              </div>
+
+              <!-- كلمة المرور -->
+              <div class="flex border rounded overflow-hidden">
+                
+ <div class="relative w-full">
+
+  <input 
+    id="password"
+    type="password"
+    placeholder="كلمة المرور"
+    class="w-full border  p-3 "
+  />
+
+  <button type="button" id="togglePassword" class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-300">
+    <i class="fa-solid fa-eye"></i>
+  </button>
+
+</div>
+
+
+               <span class="border-r w-[50px] flex items-center px-3">
+                  <img src="images/inpt_passw.webp" alt="phone" />
+                </span>
+
+                
+
+                <!-- <span class="px-4 flex items-center text-gray-400"> 👁 </span> -->
+              </div>
+
+              <!-- الشروط -->
+              <div
+                class="flex items-start gap-3 text-sm  text-gray-600 leading-6"
+              >
+                <input type="checkbox" class="mt-2" />
+
+                <p>
+                  بالضغط على "تسجيل"، فإنك توافق على شروط استخدام منصة معلمي،
+                  وتقر بأنك قرأت سياسة الخصوصية. أنت توافق أيضًا على تلقي رسائل
+                  البريد الإلكتروني أو المكالمات أو الرسائل النصية القصيرة من
+                  منصة معلمي. سيتم استخدام بريدك الإلكتروني ورقم الهاتف الذي
+                  تقدمه لأغراض إعلامية و / أو تسويقية. الموافقة على تلقي الرسائل
+                  التسويقية ليست شرطًا لاستخدام خدمات منصة معلمي. أنت تدرك أنه
+                  يمكنك إلغاء الاشتراك من خلال إرسال طلب لإدارة منصة معلمي.
+                </p>
+              </div>
+
+              <!-- زر التسجيل -->
+              <button
+                class="w-full mt-6 bg-[#6B8F87] hover:bg-[#5c7c75] transition text-white py-4 rounded flex items-center justify-center gap-3 text-lg font-semibold"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="white"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+                  />
+                </svg>
+
+                تسجيل
+              </button>
+
+              <hr class="my-6" />
+
+              <!-- تسجيل الدخول -->
+              <p class="text-center text-lg">
+                إذا كنتم مسجلين مسبقاً يرجى الضغط هنا
+                <a href="login2.html" target="_blank" class="text-[#6B8F87] font-semibold underline">
+                  تسجيل الدخول
+                </a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- فورم التسجيل -->
+    </section>
+
+    <footer class="bg-[#FAFBFE] pt-8 pb-8 px-6 mt-6 lg:font-bold">
+      <div class="container mx-auto lg:items-start lg:w-[90%]">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-right mb-12">
+          <!-- شعار المنصة والوصف -->
+          <div class="md:col-span-1 text-start">
+            <div class="flex items-center justify-start mb-6">
+              <span class="text-3xl font-black text-[#608F86]"
+                >حصتك<span class="text-[#D98E73]">.</span></span
+              >
+            </div>
+            <p
+              class="text-black text-sm font-light leading-relaxed"
+              data-key="footer_description"
+            >
+              المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم
+              الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار
+              منافسة، ومرونة عالية تتيح إمكانية تغيير المعلمين واختيار الأوقات
+              المناسبة للحصول على الدروس الخاصة بما يحقق التفوق العلمي للطلاب
+              والطالبات في مسيرتهم التعليمية.
+            </p>
+            <br />
+            <a
+              href="#"
+              class="text-[#608F86] font-bold hover:text-black"
+              data-key="footer_read_more"
+              >الإطلاع على المزيد</a
+            >
+          </div>
+
+          <!-- روابط سريعة والمزيد -->
+          <div class="flex flex-col justify-center items-between md:col-span-1 text-start">
+            <div>
+              <h3
+                class="text-xl mb-10 font-[18px] font-medium inline-block"
+                data-key="Quick_links"
+              >
+                روابط سريعه
+              </h3>
+            </div>
+
+            <div class="flex flex-row justify-between items-start">
+              <ul class="space-y-4 text-black font-[20px] font-light">
+                <li>
+                  <a
+                    href="index.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="home_link"
+                    >الصفحة الرئيسية</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="login.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="student_registration_link"
+                    >التسجيل للطلاب والطالبات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="login_tsh.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="teacher_registration_link"
+                    >التسجيل للمعلمين والمعلمات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="sels.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="marketer_registration_link"
+                    >التسجيل كمسوق</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="package.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="subscriptions_link"
+                    >الاشتراكات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="materials.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="courses_guide_link"
+                    >دليل تعريف المقررات</a
+                  >
+                </li>
+              </ul>
+
+              <ul class="space-y-4 text-black font-[20px] font-light">
+                <li>
+                  <a
+                    href="about-us.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="about_platform_link"
+                    >حول المنصة</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="contact-us.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="contact_link"
+                    >تواصل معنا</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="faq.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="faq_link"
+                    >الأسئلة الشائعة</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="how-to-work.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="how_it_works_link"
+                    >كيف تعمل المنصة</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="terms-and-conditions.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="terms_link"
+                    >شروط وأحكام</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="privacy-policy.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="privacy_link"
+                    >سياسة الخصوصية</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- بيانات التواصل -->
+          <div class="text-start">
+            <h3
+              class="text-xl mb-6 font-[18px] font-medium inline-block"
+              data-key="contact_info"
+            >
+              بيانات التواصل
+            </h3>
+            <p class="font-light w-[90%] pb-2" data-key="follow_us_text">
+              يمكنك متابعة أخبار منصة معلمي من خلال حسابات التواصل الاجتماعي
+              للمنصة والتواصل من خلال البريد الإلكتروني:
+            </p>
+
+            <div class="pb-3">
+              <a
+                class="font-light"
+                href="https://api.whatsapp.com/send/?phone=%2B966503565836"
+                target="_blank"
+              >
+                <img
+                  class="inline-block w-[25px] h-[25px]"
+                  src="images/whatsapp.webp"
+                  alt="whatsapp"
+                />
+                <span data-key="whatsapp_text">واتس أب :</span>
+              </a>
+              <a
+                class="font-light"
+                href="https://api.whatsapp.com/send/?phone=%2B966503565836"
+                target="_blank"
+                >+966503565836</a
+              >
+            </div>
+
+            <div>
+              <a
+                class="font-light"
+                href="mailto:info@moalimy.com"
+                target="_blank"
+              >
+                <img
+                  class="inline-block w-[25px] h-[25px]"
+                  src="images/gmail.webp"
+                  alt="gmail"
+                />
+                <span data-key="email_text">البريد الإلكتروني :</span>
+              </a>
+              <a
+                class="font-light"
+                href="mailto:info@moalimy.com"
+                target="_blank"
+                >info@moalimy.com</a
+              >
+            </div>
+
+            <div class="flex justify-start items-center gap-4 pt-3">
+              <a href="https://x.com/moalimy_portal" target="_blank"
+                ><img
+                  src="images/sos_icon1.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon1"
+              /></a>
+              <a
+                href="https://www.instagram.com/moalimy.portal/"
+                target="_blank"
+                ><img
+                  src="images/sos_icon2.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon2"
+              /></a>
+              <a href="https://www.facebook.com/moalimy.portal/" target="_blank"
+                ><img
+                  src="images/sos_icon3.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon3"
+              /></a>
+              <a href="https://www.tiktok.com/@moalimy" target="_blank"
+                ><img
+                  src="images/sos_icon4.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon4"
+              /></a>
+            </div>
+
+            <!-- <div class="flex justify-start items-center gap-2 mt-3">
+                    <a href="#"><img src="images/pay1.webp" alt="pay1" class="w-[35px] h-[25px]"></a>
+                    <a href="#"><img src="images/pay2.webp" alt="pay2" class="w-[35px] h-[25px]"></a>
+                    <a href="#"><img src="images/pay3.webp" alt="pay3" class="w-[30px] h-[30px]"></a>
+                </div> -->
+            <div class="flex justify-start items-center gap-2 mt-3">
+              <a
+                href="https://moalimy.com/public/assets/file/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9.pdf"
+                target="_blank"
+              >
+                <img
+                  class="w-[30px] h-[30px]"
+                  src="images/at-logo.webp"
+                  alt="at-logo"
+              /></a>
+              <a
+                href="https://moalimy.com/public/assets/file/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9%20-%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B3%D9%84%D9%83%D8%AA%20%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf"
+                ><img
+                  src="images/pay5.webp"
+                  alt="pay5"
+                  class="w-[30px] h-[35px]"
+              /></a>
+              <div class="border-l h-[35px] w-[2px] border-gray-400"></div>
+              <img
+                src="images/pay4.webp"
+                alt="pay4"
+                class="w-[30px] h-[30px]"
+              />
+              <img
+                src="images/pay3.webp"
+                alt="pay3"
+                class="w-[30px] h-[30px]"
+              />
+              <img
+                src="images/pay2.webp"
+                alt="pay2"
+                class="w-[35px] h-[25px]"
+              />
+              <img
+                src="images/pay1.webp"
+                alt="pay1"
+                class="w-[35px] h-[25px]"
+              />
+              <img
+                src="images/tamara.webp"
+                alt="tamara"
+                class="w-[35px] h-[25px]"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="border-b border-gray-300"></div>
+        <div class="font-[#656565] text-center font-light pt-4">
+          <p>
+            Copyright © 2022
+            <span
+              ><a href="https://moalimy.com/" target="_blank"
+                >moalimy.com
+                <img
+                  class="inline-block ml-2 mr-2"
+                  src="images/line3.png"
+                  alt="line3" /></a
+            ></span>
+            All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    
+
+    <script>
+      const btn = document.getElementById("countryBtn");
+      const list = document.getElementById("countryList");
+      const code = document.getElementById("selectedCode");
+      const flag = document.getElementById("selectedFlag");
+      const arrow = document.getElementById("arrow");
+
+      btn.onclick = () => {
+        list.classList.toggle("hidden");
+
+        if (list.classList.contains("hidden")) {
+          arrow.textContent = "▼";
+        } else {
+          arrow.textContent = "▲";
+        }
+      };
+
+      document.querySelectorAll("#countryList li").forEach((item) => {
+        item.onclick = () => {
+          code.textContent = item.dataset.code;
+          flag.src = item.dataset.flag;
+
+          list.classList.add("hidden");
+          arrow.textContent = "▼";
+        };
+      });
+
+
+      const password = document.getElementById("password");
+const toggle = document.getElementById("togglePassword");
+const icon = toggle.querySelector("i");
+
+toggle.addEventListener("click", () => {
+  if(password.type === "password"){
+    password.type = "text";          // يظهر الباسورد
+    icon.classList.remove("fa-eye");
+    icon.classList.add("fa-eye-slash"); // العين يظهر عليها خط
+  } else {
+    password.type = "password";      // يرجع كنقط
+    icon.classList.remove("fa-eye-slash");
+    icon.classList.add("fa-eye");      // العين ترجع بدون خط
+  }
+});
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+<script src="lang.js"></script>
+  </body>
+</html>

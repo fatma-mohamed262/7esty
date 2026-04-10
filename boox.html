@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شراء باقات الهدايا - معلمي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #f8f9fa; }
+        .gift-header { 
+            background: linear-gradient(rgba(77, 128, 118, 0.8), rgba(77, 128, 118, 0.8)), 
+                        url('https://img.freepik.com/free-photo/top-view-wrapped-gifts-with-copy-space_23-2148310344.jpg');
+            background-size: cover; background-position: center; height: 120px;
+        }
+        .card-option { border: 2px solid #e5e7eb; transition: 0.3s; cursor: pointer; position: relative; }
+        .card-option.active { border-color: #4D8076; background-color: #F0F7F5; }
+        .card-option.active::after { content: '✓'; position: absolute; top: -10px; left: -10px; background: #E68A6E; color: white; width: 24px; height: 24px; border-radius: 5px; display: flex;
+         justify-content: center; font-size: 12px; }
+        .input-group label { display: block; font-weight: bold; font-size: 13px; color: #333; margin-bottom: 8px; }
+        .custom-input { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; outline: none; transition: 0.3s; }
+        .custom-input:focus { border-color: #4D8076; box-shadow: 0 0 5px rgba(77,128,118,0.2); }
+    </style>
+</head>
+<body>
+  <nav class="flex items-center md:justify-between   shadow-sm bg-white sticky top-0 z-50 " dir="rtl">
+    <div class="flex justify-start items-center ">
+         <div class=" md:w-[130px] md:h-[98px] "><img src="images/home_shape2.webp" class="w-full h-full " alt=""></div>
+    <div class="flex items-center justify-start gap-4 ">
+       
+        <a href="index.html" class="font-bold md:text-4xl text-[#4D8076]">حصتك<span class="text-[#D98E73]">.</span></a>
+        <div class="h-10 w-[1px] bg-gray-200 mx-2"></div>
+        <!-- <a href="https://moalimy.com/public/assets/file/__%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%AC%D9%87%D8%A9%20%D9%85%D9%88%D9%94%D9%87%D9%84%D8%A9%20%D9%83%D9%85%D9%82%D8%AF%D9%85%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B3%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9%20-%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B3%D9%84%D9%83%D8%AA%20%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA(%D9%85%D9%86%D8%B5%D8%A9%20%D9%85%D8%B9%D9%84%D9%85%D9%8A).pdf" class="text-[10px] leading-tight text-gray-500">
+            <span data-key="platform_text">المنصة معتمدة من:</span><br>
+            <span class="font-bold text-gray-700 text-[12px]" data-key="platform_name">المركز الوطني للتعليم الإلكتروني</span>
+        </a> -->
+    </div>
+    </div>
+
+    <div class=" flex items-center justify-between gap-4  md:gap-8">
+        <a href="video.html" class="bg-[#D98E73] text-white px-5 py-2 rounded-full md:flex md:items-center gap-2 hover:bg-[#c57d63] transition text-[19px] hidden md:block py-3">
+    <span data-key="videos_button">فيديوهات تعليمية</span>
+    <i class="fa-solid fa-video"></i>
+</a>
+
+<a href="boox.html" class="border border-gray-300 text-gray-600 px-5 py-2 rounded-full md:flex md:items-center gap-2 hover:bg-gray-50 text-[20px] px-4 hidden md:block">
+    <span data-key="gift_cards_button">بطاقات هدايا</span>
+    <img class="w-[31px] h-[40px] relative -top-2" src="images/animated_GIFT.gif" alt="animated_GIFT">
+</a>
+      <div class="block md:hidden"><img class="w-[45px] h-[40px] relative -top-2 " src="images/animated_GIFT.gif" alt="animated_GIFT"></div>  
+        <div class="relative inline-block">
+            <button id="dropdownDefaultButton" data-dropdown-toggle="dropdown"
+                class="w-10 h-8 flex items-center justify-center border-2 border-[#608F86] rounded-md text-[#608F86] font-bold hover:border-[#DBA084] hover:text-[#DBA084] transition">
+                ع
+            </button>
+
+            <div id="dropdown" class="hidden absolute right-0 mt-2 w-36 bg-white rounded-lg shadow border">
+                <ul class="py-2 text-sm text-gray-700">
+                    <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-lang="ar">العربية</a></li>
+                    <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-lang="en">English</a></li>
+                    <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-lang="fr">Français</a></li>
+                </ul>
+            </div>
+        </div>
+         <a href="https://moalimy.com/public/assets/file/__%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%AC%D9%87%D8%A9%20%D9%85%D9%88%D9%94%D9%87%D9%84%D8%A9%20%D9%83%D9%85%D9%82%D8%AF%D9%85%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B3%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9%20-%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B3%D9%84%D9%83%D8%AA%20%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA(%D9%85%D9%86%D8%B5%D8%A9%20%D9%85%D8%B9%D9%84%D9%85%D9%8A).pdf" class="text-[10px] leading-tight text-gray-500">
+            <img src="images/home_shape3.webp" alt="" class="md:w-[125px] md:h-[65px]">
+        </a>
+         <div class=" md:w-[100px] md:y-[90px]"><img src="images/home_shape1.webp" alt=""></div>
+    </div>
+   
+
+    <!-- <div class="flex items-center gap-4">
+        <a href="login.html" class="bg-[#4D8076] text-white px-8 py-2 rounded-full font-bold hover:bg-[#3d665e] transition" data-key="subscribe_button">
+            اشترك معنا
+        </a>
+        <a href="login2.html" class="bg-gray-100 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-200" data-key="login_button">
+            دخول
+        </a>
+        <div class="relative cursor-pointer">
+           <a href="view-cart.html">  <span class="absolute -top-2 -right-2 bg-black text-white text-[10px] w-5 h-5 flex items-center justify-center rounded-full">0</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg></a>
+        </div>
+    </div> -->
+</nav>
+
+    <div class="gift-header flex items-center justify-center">
+        <h1 class="text-white text-2xl font-black" data-key="gift_packages_title">شراء باقات الهدايا</h1>
+    </div>
+
+  <div class="container mx-auto px-4 -mt-6 pb-20">
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg p-8">
+        
+        <p class="text-center text-[#4D8076] font-bold text-sm mb-10" data-key="gift_description">
+            يمكنك من خلال هذه الخدمة إهداء من تحب من الأصدقاء والأهل باقات تعليمية لدى منصة معلمي
+        </p>
+
+        <form class="space-y-10">
+            
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="text-lg">⌨️</span>
+                    <h3 class="font-bold text-gray-700" data-key="package_type">نوع الباقة</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="card-option active p-4 rounded-xl flex items-center justify-center gap-2">
+                        <span class="text-gray-500">👤</span>
+                        <span class="font-bold text-[#4D8076]" data-key="specific_package">باقة محددة</span>
+                    </div>
+                    <div class="card-option p-4 rounded-xl flex items-center justify-center gap-2 bg-gray-50 opacity-60">
+                        <span class="text-gray-500">🪄</span>
+                        <span class="font-bold text-gray-500" data-key="varied_package">باقة متنوعة</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="input-group">
+                    <label data-key="recipient_name">👤 اسم الذي تود إهدائه</label>
+                    <input type="text" placeholder="اسم الذي تود إهدائه" class="custom-input text-right" data-key-placeholder="recipient_name_placeholder">
+                </div>
+                <div class="input-group">
+                    <label data-key="recipient_phone">📞 هاتف الذي تود إهدائه</label>
+                    <div class="flex gap-2">
+                        <div class="border rounded px-2 flex items-center bg-gray-50 text-xs font-bold" data-key="phone_code">+20 🇪🇬</div>
+                        <input type="tel" placeholder="هاتف الذي تود إهدائه" class="custom-input text-right" data-key-placeholder="recipient_phone_placeholder">
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="input-group">
+                    <label data-key="education_level">📖 المرحلة الدراسية</label>
+                    <select class="custom-input bg-white appearance-none" data-key-placeholder="education_level_placeholder">
+                        <option data-key="primary">الابتدائي</option>
+                        <option data-key="middle">المتوسط</option>
+                        <option data-key="secondary">الثانوي</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label data-key="subject">📖 المادة</label>
+                    <select class="custom-input bg-white appearance-none" data-key-placeholder="subject_placeholder">
+                        <option data-key="choose_subject">اختر المادة</option>
+                        <option data-key="math">رياضيات</option>
+                        <option data-key="english">لغة إنجليزية</option>
+                    </select>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="text-lg">⌨️</span>
+                    <h3 class="font-bold text-gray-700" data-key="lesson_count">عدد الحصص</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="card-option active p-4 rounded-xl text-center">
+                        <span class="block font-bold text-[#4D8076] text-sm" data-key="2_lessons">2 حصص ( سعر الحصة 64 ريال)</span>
+                    </div>
+                    <div class="card-option p-4 rounded-xl text-center border-gray-200">
+                        <span class="block font-bold text-gray-500 text-sm" data-key="8_lessons">8 حصص ( سعر الحصة 56 ريال)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-4 pt-6 border-t">
+               <a href="index.html"> <button type="button" class="px-8 py-2 border border-[#4D8076] text-[#4D8076] rounded-lg font-bold hover:bg-gray-50" data-key="back_home">
+                    🏠 عودة
+                </button></a>
+                <button type="button" class="px-8 py-2 bg-[#6B7280] text-white rounded-lg font-bold hover:bg-gray-600 flex items-center gap-2" data-key="preview_gift">
+                    👥 معاينة الهدية
+                </button>
+                <button type="submit" class="px-8 py-2 bg-[#4D8076] text-white rounded-lg font-bold hover:bg-[#3d665e] flex items-center gap-2 shadow-md" data-key="add_to_cart">
+                    🛒 أضف للسلة
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+    <footer class="bg-black text-white pt-16 pb-8 px-6 mt-20 lg:font-bold">
+    <div class="container mx-auto lg:items-start  lg:w-[90%]  ">
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-16 text-right  mb-12  ">
+
+            <div class="md:col-span-2 ">
+                <div class="flex items-center justify-end mb-6 md:justify-start">
+                    <span class="text-3xl font-black text-[#5D9289]">حصتك<span class="text-[#D98E73]">.</span></span>
+                </div>
+                <p class="text-white text-sm leading-relaxed text-start" data-key="footer_description">
+                    المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار منافسة، ومرونة عالية تتيح إمكانية تغيير المعلمين واختيار الأوقات المناسبة للحصول على الدروس الخاصة بما يحقق التفوق العلمي للطلاب والطالبات في مسيرتهم التعليمية.
+                </p>
+
+                <div class="mt-8 flex flex-col gap-3 items-end md:items-start ">
+                    <div><h4 class="font-bold mb-2" data-key="contact_us_title">تواصل معنا</h4></div>
+                    <div class="flex gap-3 w-full ">
+                        <div class="flex gap-4  justify-center items-center">
+                        <a target="_blank" href="https://x.com/moalimy_portal" class="w-8 h-8 flex items-center justify-center bg-[#1DA1F2]  hover:scale-110 transition"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png" class="w-6 h-6"/></a>
+                        <a target="_blank" href="https://www.instagram.com/moalimy.portal/" class="w-8 h-8 flex items-center justify-center bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500  hover:scale-110 transition"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png" class="w-6 h-6"/></a>
+                        <a target="_blank" href="https://www.tiktok.com/@moalimy" class="w-8 h-8 flex items-center justify-center bg-black  hover:scale-110 transition"><img src="images/socail4.webp" class="w-6 h-6"/></a>
+                    </div>
+                    <div class="flex gap-3">
+                        <a target="_blank" href="https://apps.apple.com/us/app/%D9%85%D8%B9%D9%84%D9%85%D9%8A/id6654920904"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" class="h-10 cursor-pointer" alt="App Store"></a>
+                        <a target="_blank" href="https://play.google.com/store/apps/details?id=com.select.moalimy&pli=1"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="h-10 cursor-pointer" alt="Google Play"></a>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-xl  mb-8 font-[28px]   pb-2 inline-block" data-key="about_title">عن حصتك </h3>
+                <ul class="space-y-4 text-white font-[20px]">
+                    <li><a href="index.html" target="_blank" class="hover:text-[#DBA084] transition" data-key="home_link">الصفحة الرئيسية</a></li>
+                    <li><a href="login.html" target="_blank" class="hover:text-[#DBA084] transition" data-key="student_registration_link">التسجيل للطلاب والطالبات</a></li>
+                    <li><a href="login_tsh.html" target="_blank" class="hover:text-[#DBA084] transition" data-key="teacher_registration_link">التسجيل للمعلمين والمعلمات</a></li>
+                    <li><a href="sels.html" target="_blank" class="hover:text-[#DBA084] transition" data-key="marketer_registration_link">التسجيل كمسوق</a></li>
+                    <li><a href="package.html" target="_blank" class="hover:text-[#DBA084] transition" data-key="subscriptions_link">الاشتراكات</a></li>
+                    <li><a href="materials.html" class="hover:text-[#DBA084] transition" data-key="courses_guide_link">دليل تعريف المقررات</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-black mb-8 font-[28px] pb-2 inline-block" data-key="more_title">المزيد</h3>
+                <ul class="space-y-4 text-white font-[20px]">
+                    <li><a href="about-us.html" class="hover:text-[#DBA084] transition" data-key="about_platform_link">حول المنصة</a></li>
+                    <li><a href="contact-us.html" target="_blank" class="hover:text-[#DBA084] transition" data-key="contact_link">تواصل معنا</a></li>
+                    <li><a href="faq.html" class="hover:text-[#DBA084] transition" data-key="faq_link">الأسئلة الشائعة</a></li>
+                    <li><a href="how-to-work.html" class="hover:text-[#DBA084] transition" data-key="how_it_works_link">كيف تعمل المنصة</a></li>
+                    <li><a href="terms-and-conditions.html" class="hover:text-[#DBA084] transition" data-key="terms_link">شروط وأحكام</a></li>
+                    <li><a href="privacy-policy.html" class="hover:text-[#DBA084] transition" data-key="privacy_link">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+
+         
+
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+
+           
+
+             <div class="flex justify-start items-center gap-4 mt-3">
+            <a href="https://moalimy.com/public/assets/file/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9.pdf" target="_blank"> <img class="w-[30px] h-[30px]" src="images/at-logo.webp" alt="at-logo"></a>
+            <a href="https://moalimy.com/public/assets/file/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9%20-%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B3%D9%84%D9%83%D8%AA%20%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf"><img src="images/pay5.webp" alt="pay5" class="w-[30px] h-[35px]  "></a>
+            <img src="images/pay4.webp" alt="pay4" class="w-[50px] h-[30px]" >
+            <img src="images/pay3.webp" alt="pay3" class="w-[50px] h-[30px]">
+            <img src="images/pay2.webp" alt="pay2" class="w-[50px] h-[30px]">
+            <img  src="images/pay11.webp" alt="pay1" class="w-[50px] h-[30px] text-white">
+            <img src="images/tamara.webp" alt="tamara" class="w-[50px] h-[30px]">
+         </div>
+
+            <p class="text-gray-500 text-sm" data-key="copyright">
+                Copyright © 2026 <span class="text-white">moalimy.com</span> All Rights Reserved
+            </p>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+  <script>
+        const track = document.getElementById("sliderTrack");
+        const lines = document.querySelectorAll(".nav-line");
+        let current = 0;
+
+        function goTo(index) {
+          lines[current].classList.remove("active");
+          current = index;
+          // RTL: positive translateX moves slides to the right (next slide comes from left)
+          track.style.transform = `translateX(${current * 100}%)`;
+          lines[current].classList.add("active");
+          document.getElementById("current").textContent = current + 1;
+        }
+
+        lines.forEach((line) => {
+          line.addEventListener("click", () =>
+            goTo(parseInt(line.dataset.target)),
+          );
+        });
+
+        document.getElementById("total").textContent = lines.length;
+      </script>
+<script src="lang.js"></script>
+
+
+</body>
+</html>

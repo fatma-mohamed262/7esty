@@ -1,0 +1,1102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الأسئله الشائعه - حصتي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        font-family: "Cairo", sans-serif;
+        background-color: #ffffff;
+      }
+      .input-box {
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        transition: 0.3s;
+      }
+      .input-box:focus-within {
+        border-color: #4d8076;
+        ring: 1px #4d8076;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800">
+    <nav class="md:px-8 px-4 py-4 shadow-lg bg-white sticky top-0 z-50 w-full">
+      <div class="md:w-[80%] mx-auto flex items-center justify-between w-full">
+        <div class="flex items-center gap-4">
+          <a href="index.html" class="font-bold text-2xl text-[#4D8076]"
+            >حصتك<span class="text-[#D98E73]">.</span></a
+          >
+          <div class="h-10 w-[1px] bg-gray-200 mx-2"></div>
+        </div>
+
+        <div class="flex items-center md:gap-4 gap-2">
+          <div class="md:flex items-center md:gap-3 gap-2">
+            <div class="relative inline-block">
+              <button
+                id="dropdownDefaultButton"
+                data-dropdown-toggle="dropdown"
+                class="w-10 h-8 flex items-center justify-center border-2 border-[#608F86] rounded-md text-[#608F86] font-bold hover:border-[#DBA084] hover:text-[#DBA084] transition"
+              >
+                ع
+              </button>
+
+              <div
+                id="dropdown"
+                class="hidden absolute right-0 mt-2 w-36 bg-white rounded-lg shadow border"
+              >
+                <ul class="py-2 text-sm text-gray-700">
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100"
+                      data-lang="ar"
+                      >العربية</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100"
+                      data-lang="en"
+                      >English</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-4 py-2 hover:bg-gray-100"
+                      data-lang="fr"
+                      >Français</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <a
+            href="login.html"
+            class="bg-[#4D8076] text-white px-4 md:px-8 py-2 rounded-lg font-bold hover:bg-[#3d665e] transition"
+            data-key="Registration_button"
+          >
+            التسجيل
+          </a>
+          <a
+            href="login2.html"
+            class="bg-gray-100 text-gray-700 md:px-6 px-4 py-2 rounded-lg font-medium hover:bg-gray-200"
+            data-key="login_button"
+          >
+            دخول
+          </a>
+          <div class="relative cursor-pointer">
+           <a href="view-cart.html">  <span class="absolute -top-2 -right-2 bg-black text-white text-[10px] w-5 h-5 flex items-center justify-center rounded-full">0</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-[#4D8076]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg></a>
+        </div>
+        </div>
+      </div>
+    </nav>
+    <section>
+      <div
+        class="bg-[url('images/faqban.webp')] bg-cover bg-center h-40 md:h-64 flex items-center justify-center"
+      >
+        <h3 class="text-white md:text-3xl font-bold text-2xl" data-key="faq_link">
+          الأسئله الشائعه
+        </h3>
+      </div>
+    </section>
+
+    <section class="md:w-[80%] mx-auto w-[95%]">
+      <div class="mb-4 border-default pb-4 pt-6">
+        <ul
+          class="flex md:flex-wrap -mb-px text-sm font-medium text-center border-b md:gap-10 gap-2"
+          id="default-styled-tab"
+          data-tabs-toggle="#default-styled-tab-content"
+          data-tabs-active-classes="text-[#608f85] hover:text-[#608f85] border-[#608f85] border-b-4"
+          data-tabs-inactive-classes="dark:border-transparent text-body hover:text-[#608f85] border-default hover:border-[#608f85] text-gray-500 hover:border-b-4 transition ease-in-out duration-700"
+          role="tablist"
+        >
+          <li class="me-2" role="presentation">
+            <button
+              class="inline-block pt-4 pb-8 rounded-t-base md:text-[25px] font-bold text-md "
+              id="profile-styled-tab"
+              data-tabs-target="#styled-profile"
+              type="button"
+              role="tab"
+              aria-controls="profile"
+              aria-selected="false"
+            >
+              المعلمين والمعلمات
+            </button>
+          </li>
+          <li class="me-2" role="presentation">
+            <button
+              class="inline-block pt-4 pb-8 rounded-t-base md:text-[25px] font-bold text-md"
+              id="dashboard-styled-tab"
+              data-tabs-target="#styled-dashboard"
+              type="button"
+              role="tab"
+              aria-controls="dashboard"
+              aria-selected="false"
+            >
+              الطلاب و الطالبات
+            </button>
+          </li>
+        </ul>
+      </div>
+      <!-- *******************************الكلام ال تحت ******************************* -->
+      <div id="default-styled-tab-content">
+        <div
+          class="hidden p-4 rounded-base bg-neutral-secondary-soft"
+          id="styled-profile"
+          role="tabpanel"
+          aria-labelledby="profile-tab"
+        >
+          <div
+            id="accordion-collapse"
+            data-accordion="collapse"
+            class="rounded-base border-b border-default overflow-hidden shadow-xs"
+          >
+            <h2 id="accordion-collapse-heading-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-1"
+                aria-expanded="true"
+                aria-controls="accordion-collapse-body-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >كم الأجر الشهري الذي أستطيع الحصول عليه من خلال تقديم
+                    الدروس الخصوصية في المنصة؟</span
+                  >
+                </div>
+
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  يعتمد تقدير الدخل الشهري بحسب ساعات العمل اليومية، يمكن الحصول
+                  على 8,400 جنيه مصري تقريباً في حال العمل 5 أيام في الأسبوع
+                  وتقديم 3 حصص في اليوم، بينما يمكن الحصول على 19,600 جنيه مصري
+                  تقريباً في حال العمل 7 أيام في الأسبوع وتقديم 5 حصص في اليوم
+                </p>
+              </div>
+            </div>
+            <!-- ************************************************************** -->
+
+            <h2 id="accordion-collapse-heading-2">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-2"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-2"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل ستقوم المنصة بتوفير جهاز كمبيوتر أو انترنت للمعلم أو
+                    المعلمة؟</span
+                  >
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-2"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-2"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  لا، ينبغي أن يقوم المعلم بتوفير جهاز الكمبيوتر و الكاميرا
+                  والمايك والإنترنت وكذلك سبورة للشرح لكي يستطيع التسجيل في
+                  المنصة وتقديم خدمة الدروس الخصوصية للطلاب والطالبات.
+                </p>
+              </div>
+            </div>
+            <!-- ********************************************************** -->
+            <h2 id="accordion-collapse-heading-3">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-3"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-3"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل استطيع الاستمرار في العمل في المنصة في حال انخفاض تقييم
+                    الأداء؟</span
+                  >
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-3"
+              class="hidden"
+              aria-labelledby="accordion-collapse-heading-3"
+            >
+              <div
+                class="p-4 md:p-5 border border-t-default border-b-0 border-x-0"
+              >
+                <p class="text-[15px] text-[#656565] font-thin">
+                  تنص سياسة المنصة على التشجيع على الأداء المرتفع، حيث سيتم
+                  ايقاف حسابات المعلمين والمعلمات الذين يحصلون على تقييم منخفض
+                  عدة مرات.
+                </p>
+              </div>
+            </div>
+            <!-- ******************************************** -->
+            <h2 id="accordion-collapse-heading-4">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-4"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-4"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm ">متى يتم تحويل المستحقات المالية؟</span>
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-4"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-4"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  يتم تحويل المستحقات المالية بشكل شهري ويمكن للمعلم أو المعلمة
+                  متابعة الرصيد من خلال شاشة مخصصة للجوانب المالية.
+                </p>
+              </div>
+            </div>
+            <!-- ***************************************************** -->
+            <h2 id="accordion-collapse-heading-5">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-5"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-5"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل يمكنني تأجيل حصة دراسية مجدولة في حال حدوث ظرف طارئ ؟
+                  </span>
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-5"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-5"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  نعم يمكنكم القيام بذلك من خلال الذهاب لصفحة الحصص الدراسية
+                  وإلغاء الدرس، حيث سيتم إشعار الطالب بذلك وسيقوم الطالب أو
+                  الطالبة بعد ذلك بحجز موعد بديل لهذه الحصة
+                </p>
+              </div>
+            </div>
+            <!-- ************************************************************** -->
+            <h2 id="accordion-collapse-heading-6">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-6"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-6"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm ">هل من الضروري إدخال تقرير الحصة مباشرة؟</span>
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-6"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-6"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  حسب سياسة المنصة تعتبر الحصة مكتملة بعد إدخال التقرير، لذلك
+                  ينبغي الحرص على إدخال التقرير بشكل مباشر وذلك لاكتمال الحصة
+                  واحتساب أجرها للمعلم أو المعلمة.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- *********************************************************************** -->
+
+        <!-- <div
+
+          class="hidden p-4 rounded-base bg-neutral-secondary-soft"
+          id="styled-dashboard"
+          role="tabpanel"
+          aria-labelledby="dashboard-tab"
+        >
+          <div
+            id="accordion-collapse1"
+            data-accordion="collapse"
+            class="rounded-base border border-default overflow-hidden shadow-xs"
+          >
+            <h2 id="accordion-collapse-heading-1-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-1-1"
+                aria-expanded="true"
+                aria-controls="accordion-collapse-body-1-1"
+              >
+                <span>What is Flowbite?</span>
+                <svg
+                  data-accordion-icon
+                  class="w-5 h-5 rotate-180 shrink-0"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m5 15 7-7 7 7"
+                  />
+                </svg>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-1-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-1-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="mb-2 text-body">
+                  Flowbite is an open-source library of interactive components
+                  built on top of Tailwind CSS including buttons, dropdowns,
+                  modals, navbars, and more.
+                </p>
+                <p class="text-body">
+                  Check out this guide to learn how to
+                  <a
+                    href="/docs/getting-started/introduction/"
+                    class="text-fg-brand hover:underline"
+                    >get started</a
+                  >
+                  and start developing websites even faster with components on
+                  top of Tailwind CSS.
+                </p>
+              </div>
+            </div>
+            <h2 id="accordion-collapse-heading-2-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-2-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-2-1"
+              >
+                <span>Is there a Figma file available?</span>
+                <svg
+                  data-accordion-icon
+                  class="w-5 h-5 rotate-180 shrink-0"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m5 15 7-7 7 7"
+                  />
+                </svg>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-2-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-2-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="mb-2 text-body">
+                  Flowbite is first conceptualized and designed using the Figma
+                  software so everything you see in the library has a design
+                  equivalent in our Figma file.
+                </p>
+                <p class="text-body">
+                  Check out the
+                  <a
+                    href="https://flowbite.com/figma/"
+                    class="text-fg-brand hover:underline"
+                    >Figma design system</a
+                  >
+                  based on the utility classes from Tailwind CSS and components
+                  from Flowbite.
+                </p>
+              </div>
+            </div>
+            <h2 id="accordion-collapse-heading-3-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-3-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-3-1"
+              >
+                <span
+                  >What are the differences between Flowbite and Tailwind
+                  UI?</span
+                >
+                <svg
+                  data-accordion-icon
+                  class="w-5 h-5 rotate-180 shrink-0"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m5 15 7-7 7 7"
+                  />
+                </svg>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-3-1"
+              class="hidden"
+              aria-labelledby="accordion-collapse-heading-3-1"
+            >
+              <div
+                class="p-4 md:p-5 border border-t-default border-b-0 border-x-0"
+              >
+                <p class="mb-2 text-body">
+                  The main difference is that the core components from Flowbite
+                  are open source under the MIT license, whereas Tailwind UI is
+                  a paid product. Another difference is that Flowbite relies on
+                  smaller and standalone components, whereas Tailwind UI offers
+                  sections of pages.
+                </p>
+                <p class="mb-2 text-body">
+                  However, we actually recommend using both Flowbite, Flowbite
+                  Pro, and even Tailwind UI as there is no technical reason
+                  stopping you from using the best of two worlds.
+                </p>
+                <p class="mb-2 text-body">
+                  Learn more about these technologies:
+                </p>
+                <ul class="ps-5 text-body list-disc">
+                  <li>
+                    <a
+                      href="https://flowbite.com/pro/"
+                      class="text-fg-brand hover:underline"
+                      >Flowbite Pro</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://tailwindui.com/"
+                      rel="nofollow"
+                      class="text-fg-brand hover:underline"
+                      >Tailwind UI</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div> -->
+     <!-- ****************************************************2********************** -->
+        <div
+          class="hidden p-4 rounded-base bg-neutral-secondary-soft"
+          id="styled-dashboard"
+          role="tabpanel"
+          aria-labelledby="dashboard-tab"
+        >
+          <div
+            id="accordion-collapse1"
+            data-accordion="collapse"
+            class="rounded-base border-b border-default overflow-hidden shadow-xs"
+          >
+            <h2 id="accordion-collapse-heading-1-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-1-1"
+                aria-expanded="true"
+                aria-controls="accordion-collapse-body-1-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل يمكنني شراء أكثر من باقة؟</span
+                  >
+                </div>
+
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-1-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-1-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  نعم يمكنكم شراء أكثر من باقة مثلا باقة للغة الإنجليزية وباقة أخرى للرياضيات، كما يمكنكم شراء باقة ثالثة لمادة تعليمية أخرى
+
+
+                </p>
+              </div>
+            </div>
+            <!-- ************************************************************** -->
+
+            <h2 id="accordion-collapse-heading-2-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-2-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-2-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل يمكنني الإختيار بين معلم أو معلمة؟</span
+                  >
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-2-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-2-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  لنعم يمكنكم بعد شراء الباقة، اختيار إما معلم أو معلمة لتقديم الدروس الخصوصية عن بعد، كما يمكنكم تغيير المعلم أو المعلمة بأي وقت
+                </p>
+              </div>
+            </div>
+            <!-- ********************************************************** -->
+            <h2 id="accordion-collapse-heading-3-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-3-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-3-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل يمكنني الرجوع لتقارير الحصص الدراسية عن بعد السابقة والاطلاع على ما تم تقديمه لي أثناء الحصص؟</span
+                  >
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-3-1"
+              class="hidden"
+              aria-labelledby="accordion-collapse-heading-3-1"
+            >
+              <div
+                class="p-4 md:p-5 border border-t-default border-b-0 border-x-0"
+              >
+                <p class="text-[15px] text-[#656565] font-thin">
+                  نعم يمكنكم الرجوع لجميع الحصص السابقة، والاطلاع على تقاريرها
+                </p>
+              </div>
+            </div>
+            <!-- ******************************************** -->
+            <h2 id="accordion-collapse-heading-4-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-4-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-4-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm ">هل يمكنني تأجيل حصة دراسية مجدولة في حال حدوث ظرف طارئ ؟</span>
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-4-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-4-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  نعم يمكنكم القيام بذلك من خلال الذهاب لصفحة الحصص الدراسية وإلغاء الدرس، كما يمكنكم حجز موعد بديل لهذه الحصة من خلال زيارة الشاشة الرئيسية - الحصص المتبقية الغير مجدولة.
+
+
+                </p>
+              </div>
+            </div>
+            <!-- ***************************************************** -->
+            <h2 id="accordion-collapse-heading-5-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-5-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-5-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm "
+                    >هل يمكنني تقييم المعلم أو المعلمة؟
+                  </span>
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-5-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-5-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  نعم يمكنكم تقييم المعلم أو المعلمة، علماً أن نتيجة التقييم سوف تؤثر على المعلم أو المعلمة.
+
+
+                </p>
+              </div>
+            </div>
+            <!-- ************************************************************** -->
+            <h2 id="accordion-collapse-heading-6-1">
+              <button
+                type="button"
+                class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3"
+                data-accordion-target="#accordion-collapse-body-6-1"
+                aria-expanded="false"
+                aria-controls="accordion-collapse-body-6-1"
+              >
+                <div class="flex gap-2">
+                  <img src="images/faqimg1.png" alt="feq" class="w-[20px] h-[20px]" />
+                  <span class="md:text-[20px] font-bold text-sm ">ما هي الفائدة من التدريب على الاختبارات؟
+</span>
+                </div>
+                <span
+                  class="icon text-4xl text-gray-500 font-bold transition-all duration-300"
+                ></span>
+              </button>
+            </h2>
+            <div
+              id="accordion-collapse-body-6-1"
+              class="hidden border border-s-0 border-e-0 border-t-0 border-b-default"
+              aria-labelledby="accordion-collapse-heading-6-1"
+            >
+              <div class="p-4 md:p-5">
+                <p class="text-[15px] text-[#656565] font-thin">
+                  نماذج الاختبارات الأون لاين المتوفرة في المنصة تم وضعها لغرض اتاحة التدريب على حل الاختبارات، يمكن للطلاب والطالبات تكرار الاختبار عدة مرات وإلى حين الحصول على الدرجة الكاملة
+
+
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+     
+     
+     
+      </div>
+    </section>
+
+    <section class="mt-10 md:mt-2 md:translate-y-[60px]">
+    <div class="bg-[#4D8076] md:w-[70%] mx-auto flex justify-between p-4 md:p-8 md:items-center rounded-lg flex-col-reverse w-[90%] items-start md:flex-row  ">
+        <div class="md:w-[65%] ">
+          <h2 class="md:text-[36px] font-black text-white text-xl md:pb-4 " data-key="join_us_title">إنضم إلينا في منصة معلمي</h2>
+          <p class="md:text-[17px] text-white mt-4 text-sm" data-key="join_us_text">
+            لديك الشهادات المهنية والخبرة في تقديم الدروس الخصوصية بإحتراف، بادر
+            بالتسجيل وابدأ رحلتك مع منصة معلمي
+          </p>
+        </div>
+        <div ><a href="login_tsh.html">
+            <button
+            class="md:py-3 py-2 px-4 my-4  md:px-6 border rounded-lg md:my-8 w-fit text-black bg-white hover:bg-black hover:text-white  hover:border-black transition ease-in-out duration-700 text-[19px]" data-key="join_us_button"
+          >
+            ابدأ من هنا
+          </button>
+        </a>
+            
+        </div>
+      </div>
+    </section>
+
+    <div class="border md:mb-12 mt-6"></div>
+
+    <footer class="bg-[#FAFBFE] pt-8 pb-8 px-6 mt-6 lg:font-bold">
+      <div class="container mx-auto lg:items-start lg:w-[90%]">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-right mb-12 ">
+          <div class="md:col-span-1 text-start">
+            <div class="flex items-center justify-start mb-6">
+              <span class="text-3xl font-black text-[#608F86]"
+                >حصتك<span class="text-[#D98E73]">.</span></span
+              >
+            </div>
+            <p
+              class="text-black text-sm font-light leading-relaxed"
+              data-key="footer_description"
+            >
+              المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم
+              الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار
+              منافسة، ومرونة عالية تتيح إمكانية تغيير المعلمين واختيار الأوقات
+              المناسبة للحصول على الدروس الخاصة بما يحقق التفوق العلمي للطلاب
+              والطالبات في مسيرتهم التعليمية.
+            </p>
+            <br />
+
+            <a
+              href="#"
+              class="text-[#608F86] font-bold hover:text-black"
+              data-key="footer_read_more"
+              >الإطلاع على المزيد</a
+            >
+          </div>
+
+          <div class="flex flex-col justify-center items-between md:col-span-1 text-start">
+            <div>
+              <h3
+                class="text-xl mb-10 font-[18px] font-medium inline-block"
+                data-key="Quick_links"
+              >
+                روابط سريعه
+              </h3>
+            </div>
+
+            <div class="flex flex-row justify-between items-center">
+              <ul class="space-y-4 text-black font-[20px] font-light">
+                <li>
+                  <a
+                    href="index.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="home_link"
+                    >الصفحة الرئيسية</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="login.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="student_registration_link"
+                    >التسجيل للطلاب والطالبات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="login_tsh.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="teacher_registration_link"
+                    >التسجيل للمعلمين والمعلمات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="sels.html"
+                    target="_blank"
+                    class="hover:text-[#608F86] transition"
+                    data-key="marketer_registration_link"
+                    >التسجيل كمسوق</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="package.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="subscriptions_link"
+                    >الاشتراكات</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="materials.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="courses_guide_link"
+                    >دليل تعريف المقررات</a
+                  >
+                </li>
+              </ul>
+
+              <ul class="space-y-4 text-black font-[20px] font-light">
+                <li>
+                  <a
+                    href="about-us.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="about_platform_link"
+                    >حول المنصة</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="contact-us.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="contact_link"
+                    >تواصل معنا</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="faq.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="faq_link"
+                    >الأسئلة الشائعة</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="how-to-work.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="how_it_works_link"
+                    >كيف تعمل المنصة</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="terms-and-conditions.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="terms_link"
+                    >شروط وأحكام</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="privacy-policy.html"
+                    class="hover:text-[#608F86] transition"
+                    data-key="privacy_link"
+                    >سياسة الخصوصية</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="text-start">
+            <div>
+              <h3
+                class="text-xl mb-6 font-[18px] font-medium inline-block"
+                data-key="contact_info"
+              >
+                بيانات التواصل
+              </h3>
+            </div>
+            <p class="font-light w-[90%] pb-2" data-key="follow_us_text">
+              يمكنك متابعة أخبار منصة معلمي من خلال حسابات التواصل الاجتماعي
+              للمنصة والتواصل من خلال البريد الإلكتروني:
+            </p>
+
+            <div class="pb-3">
+              <a
+                class="font-light"
+                href="https://api.whatsapp.com/send/?phone=%2B966503565836&text&type=phone_number&app_absent=0"
+                target="_blank"
+                ><img
+                  class="inline-block w-[25px] h-[25px]"
+                  src="images/whatsapp.webp"
+                  alt="whatsapp"
+                />
+                <span data-key="whatsapp_text">واتس أب :</span> </a
+              ><a
+                class="font-light"
+                href="https://api.whatsapp.com/send/?phone=%2B966503565836&text&type=phone_number&app_absent=0"
+                target="_blank"
+                >+966503565836</a
+              >
+            </div>
+            <div>
+              <a
+                class="font-light"
+                href="https://api.whatsapp.com/send/?phone=%2B966503565836&text&type=phone_number&app_absent=0"
+                target="_blank"
+                ><img
+                  class="inline-block w-[25px] h-[25px]"
+                  src="images/gmail.webp"
+                  alt="gmail"
+                />
+                <span data-key="email_text">البريد الإلكتروني :</span> </a
+              ><a
+                class="font-light"
+                href="https://mail.google.com/mail/u/0/"
+                target="_blank"
+                >info@moalimy.com</a
+              >
+            </div>
+
+            <div class="flex justify-start items-center gap-4 pt-3">
+              <a href="https://x.com/moalimy_portal" target="_blank"
+                ><img
+                  src="images/sos_icon1.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon1"
+              /></a>
+              <a
+                href="https://www.instagram.com/moalimy.portal/"
+                target="_blank"
+                ><img
+                  src="images/sos_icon2.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon1"
+              /></a>
+              <a href="https://www.facebook.com/moalimy.portal/" target="_blank"
+                ><img
+                  src="images/sos_icon3.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon1"
+              /></a>
+              <a href="https://www.tiktok.com/@moalimy" target="_blank"
+                ><img
+                  src="images/sos_icon4.webp"
+                  class="w-[35px] h-[35px] rounded-full bg-white hover:bg-gray-100"
+                  alt="sos_icon1"
+              /></a>
+            </div>
+            <div class="flex justify-start items-center gap-2 mt-3">
+              <a
+                href="https://moalimy.com/public/assets/file/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9.pdf"
+                target="_blank"
+              >
+                <img
+                  class="w-[30px] h-[30px]"
+                  src="images/at-logo.webp"
+                  alt="at-logo"
+              /></a>
+              <a
+                href="https://moalimy.com/public/assets/file/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9%20-%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%B3%D9%84%D9%83%D8%AA%20%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf"
+                ><img
+                  src="images/pay5.webp"
+                  alt="pay5"
+                  class="w-[30px] h-[35px]"
+              /></a>
+              <div class="border-l h-[35px] w-[2px] border-gray-400"></div>
+              <img
+                src="images/pay4.webp"
+                alt="pay4"
+                class="w-[30px] h-[30px]"
+              />
+              <img
+                src="images/pay3.webp"
+                alt="pay3"
+                class="w-[30px] h-[30px]"
+              />
+              <img
+                src="images/pay2.webp"
+                alt="pay2"
+                class="w-[35px] h-[25px]"
+              />
+              <img
+                src="images/pay1.webp"
+                alt="pay1"
+                class="w-[35px] h-[25px]"
+              />
+              <img
+                src="images/tamara.webp"
+                alt="tamara"
+                class="w-[35px] h-[25px]"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="border-b border-gray-300"></div>
+        <div class="font-[#656565] text-center font-light">
+          <p>
+            Copyright © 2022
+            <span
+              ><a href="https://moalimy.com/" target="_blank"
+                >moalimy.com
+                <img
+                  class="inline-block ml-2 mr-2"
+                  src="images/line3.png"
+                  alt="line3" /></a
+            ></span>
+            All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <script src="lang.js"></script>
+  </body>
+</html>
